@@ -1174,6 +1174,27 @@
       "approximate": true,
       "youtubeUrl": "https://www.youtube.com/watch?v=U_zAmhvllOw",
       "youtubeTime": ""
+    },
+    {
+      "name": "喜鼎海胆水饺（上海泸定路店）",
+      "address": "上海市普陀区泸定路276弄浙铁绿城·长风中心二期南区7号楼1楼",
+      "district": "普陀 · 长风",
+      "cuisine": "大连海鲜 / 水饺",
+      "description": "喜鼎在上海的首店，主打大连风味海鲜。招牌是原汁海胆水饺，还可以点一份东沟蟹香炒本鸡蛋。",
+      "dishes": [
+        "原汁海胆水饺",
+        "东沟蟹香炒本鸡蛋",
+        "奇妙虾球"
+      ],
+      "lat": 31.227488,
+      "lng": 121.383259,
+      "id": "736159db-7ac2-58c3-a034-9af75b4c9a1c",
+      "approximate": true,
+      "youtubeUrl": "",
+      "youtubeTime": "",
+      "source": "https://hk.trip.com/restaurant/china/shanghai/detail/restaurant-97682579/",
+      "pin_source": "https://zhongyouke.com/en/p/1313",
+      "reviewed": "2026-12-26"
     }
   ]
 }
