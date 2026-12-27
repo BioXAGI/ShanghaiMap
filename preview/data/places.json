@@ -1195,6 +1195,48 @@
       "source": "https://hk.trip.com/restaurant/china/shanghai/detail/restaurant-97682579/",
       "pin_source": "https://zhongyouke.com/en/p/1313",
       "reviewed": "2026-12-26"
+    },
+    {
+      "name": "龙吟山房（苏河湾万象天地店）",
+      "address": "上海市静安区福建北路100号苏河湾万象天地慎余里4号楼",
+      "district": "静安 · 苏河湾",
+      "cuisine": "淮扬菜 / 南京菜",
+      "description": "藏在慎余里4号楼的淮扬菜馆。狮子头里配了蟹粉和西班牙火腿，冷菜可以尝尝南京盐水鸽。",
+      "dishes": [
+        "西班牙火腿蟹粉狮子头",
+        "二十年老卤南京盐水鸽",
+        "花胶雪绒望月"
+      ],
+      "lat": 31.244341,
+      "lng": 121.472804,
+      "id": "10834458-e401-508b-ae8c-c3ec4a444a66",
+      "approximate": true,
+      "youtubeUrl": "",
+      "youtubeTime": "",
+      "source": "https://us.trip.com/restaurant/china/shanghai/detail/restaurant-135975342/",
+      "pin_source": "https://gs.ctrip.com/html5/you/foods/fooddetail/2/135975342.html",
+      "reviewed": "2026-12-26"
+    },
+    {
+      "name": "额尔敦传统涮·烤全羊（延安店）",
+      "address": "上海市静安区延安中路1111号延安饭店内",
+      "district": "静安 · 静安寺",
+      "cuisine": "内蒙古菜 / 铜锅涮羊肉 / 草原涮肉",
+      "description": "延安饭店里的蒙古风味涮肉馆。可以点一盘羊围脖和一盘鲜切羊腿肉，放进景泰蓝铜锅里涮着吃。",
+      "dishes": [
+        "原创羊围脖",
+        "鲜切羊腿肉",
+        "草原羊肉烧麦"
+      ],
+      "lat": 31.222709,
+      "lng": 121.443233,
+      "id": "84f0c557-0045-5d92-9eb2-acdbf67c95c9",
+      "approximate": true,
+      "youtubeUrl": "",
+      "youtubeTime": "",
+      "source": "https://www.zaoseo.com/place/1730933",
+      "pin_source": "https://gs.ctrip.com/html5/you/foods/fooddetail/2/130000370.html",
+      "reviewed": "2026-12-26"
     }
   ]
 }
